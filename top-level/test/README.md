@@ -7,8 +7,8 @@ This folder includes ontology test cases defined according to the OWLUnit specif
 First, obtain a local copy of this repository:
 
 ```bash
-git clone https://github.com/hacid-project/knowledge-graph.git
-cd knowledge-graph/ontologies/top-level
+git clone https://github.com/hacid-project/hacid-ontologies.git
+cd hacid-ontologies/top-level
 ```
 
 ## 2. Download OWLUnit
