@@ -6,10 +6,10 @@ Collective Intelligence in Open-Ended Domains), developed by the
 Italy (CNR-ISTC). They are the foundation of the HACID knowledge graphs, such as the
 [medical diagnostics knowledge graph](https://github.com/hacid-project/medical-knowledge-graph).
 
-> **Status (2026-11-30): prepared, not yet in use.** These ontologies are still published, at the same IRIs, from
+> **Status (2026-12-02): not yet in use.** These ontologies are still published, at the same IRIs, from
 > [`hacid-project/knowledge-graph`](https://github.com/hacid-project/knowledge-graph). The w3id.org rules of
-> `https://w3id.org/hacid/onto/` will point here once this repository is public and the pull request that moves them
-> is merged.
+> `https://w3id.org/hacid/onto/` will point here once the pull request that moves them is merged (the files are
+> the same).
 
 ## Contents
 
